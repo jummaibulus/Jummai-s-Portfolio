@@ -1,0 +1,9 @@
+#card-bg{
+    background-color:  #695236;
+    height: 500px;
+    margin-bottom: 10px;
+}
+#card.bg{
+    background-color: bisque;
+    margin-top: 10px;
+}
